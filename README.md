@@ -1,11 +1,10 @@
-- 👋 Hi, I’m @GLory2130
-- 👀 I’m interested in software development 
-- 💞️ I’m looking to collaborate on web developer's fields
-- 📫 How to reach me 0756754743
-- 😄 Pronouns: ...
-- ⚡ Fun fact: bugs have to be debuged🙂even tho you don't want to 
+Hi, I'm Glory
+💼 IT Business Support Professional | 💻 Software Developer Enthusiast | 🔐 Cybersecurity Advocate | 📊 Power BI & Data Analytics Enthusiast
 
-<!---
-GLory2130/GLory2130 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Passionate about building technology solutions that solve real-world problems. My expertise spans IT support, software development, cybersecurity, endpoint management, and business intelligence. I enjoy transforming data into actionable insights through Power BI and continuously exploring new technologies that drive innovation and efficiency.
+
+🌱 Currently learning: Full-Stack Development, Cybersecurity, Cloud Technologies, and Advanced Data Analytics.
+
+🤝 Open to collaborating on Web Development, Data Analytics, Automation, and Security Projects.
+
+⚡ Fun Fact: Bugs don't disappear on their own... they eventually meet a determined developer. 😄
